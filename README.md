@@ -14,7 +14,7 @@ I'm **Elvis**, a **Full Stack** developer from Brazil 🇧🇷. I started out wi
 
 - 🖥️ **Old-school back-end:** PHP, MySQL, Apache and Linux (Debian) are my foundation. I like knowing what's happening on the server.
 - ⚛️ **Modern front-end:** React, Next.js, TypeScript, JS, CSS. Interfaces that look good *and* work.
-- 🤖 **AI in my workflow:** I use Claude, ChatGPT and Gemini every day to code, review and automate. AI is a tool, not a crutch.
+- 🤖 **AI in my workflow:** I use Claude, ChatGPT, Gemini, OpenCode and 9Router every day to code, review and automate. AI is a tool, not a crutch.
 - 🌍 **i18n & product:** I've shipped full screen translations, QA panels, notifications and visual identity work to production.
 - 📈 **Always learning:** if it's new tech, I want to try it.
 
@@ -36,7 +36,17 @@ I'm **Elvis**, a **Full Stack** developer from Brazil 🇧🇷. I started out wi
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" alt="NestJS" height="45" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="45" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" height="45" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="45" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" height="45" />
+</p>
+
+**Hosting & Deploy**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
+  <img src="https://img.shields.io/badge/Web%20Hosting-2C5364?style=for-the-badge&logo=serverfault&logoColor=white" alt="Web Hosting" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
 </p>
 
 **Front-end**
@@ -58,6 +68,8 @@ I'm **Elvis**, a **Full Stack** developer from Brazil 🇧🇷. I started out wi
   <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Claude%20Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/9Router-6E40C9?style=for-the-badge&logo=router&logoColor=white" alt="9Router" />
 </p>
 
 ---
@@ -95,8 +107,7 @@ At **Ether** (in the organization's private repositories), among other things:
 <div align="center">
 
 <a href="https://github.com/EllCTCH" target="_blank"><img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<!-- Add your LinkedIn here: replace SEU-USUARIO -->
-<a href="https://linkedin.com/in/SEU-USUARIO" target="_blank"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/elvis-henrique-1a0016190/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br/><br/>
 
